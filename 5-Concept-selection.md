@@ -44,6 +44,31 @@ SL. No. | Subsystem
 3 | Hip
 4 | Knee
 
+ Interaction Details
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
+Spatial | - | - | -
+Data | - | - | -
+Material | Yes | Yes | -
+  |   |   |  
+  |   |   |  
+Subsystem 2 | Subsystem 1 | Subsystem 2 | Subsystem 3
+Spatial | - | - | -
+Data | - | - | -
+Material | Yes | Yes | -
+  |   |   |  
+Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4
+Spatial | - | - | -
+Data | - | - | -
+Material | - | Yes | Yes
+  |   |   |  
+Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3
+Spatial | - | - | -
+Data | - | - | -
+Material | - | - | Yes
+
+
 
 ## selected Design
 ![Screenshot (4)](https://user-images.githubusercontent.com/131143086/236381662-b1aadcd7-4e73-46e6-8b04-9c4fd3fd5062.png)
