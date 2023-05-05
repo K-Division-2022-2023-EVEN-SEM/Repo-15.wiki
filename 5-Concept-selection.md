@@ -34,6 +34,16 @@ Ease of Use | - |
 Portability | (+) |
 Use of Standard Parts | (+) |
 Cost | (--) |
+## subsystems
+
+
+SL. No. | Subsystem
+---------|---------|
+1 | Arm
+2 | Neck
+3 | Hip
+4 | Knee
+
 
 ## selected Design
 ![Screenshot (4)](https://user-images.githubusercontent.com/131143086/236381662-b1aadcd7-4e73-46e6-8b04-9c4fd3fd5062.png)
