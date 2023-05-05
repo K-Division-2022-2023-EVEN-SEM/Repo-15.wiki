@@ -2,7 +2,7 @@
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
 Safety | 8 | (++) | Datum | -- | (+)
-Ease of use | 7 | (+) | Datum | (++) | -
+User friendly| 7 | (+) | Datum | (++) | -
 Portability | 8 | (++) | Datum | (+) | (+)
 Use of standard parts | 7 | (+) | Datum | - | (+)
 Cost | 8 | (--) | Datum | -- | (--)
@@ -14,22 +14,22 @@ Total |   | 30 |   | -17 | 16
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
 1 | Safety | (++) | the motors are housed inside.
--|Ease of Use | (+) | Its is easy to use.
+-|User friendly | (+) | Its is easy to use.
 -|Portability | (++) | It is portable
 -|Durability| (+) |Less damage to motor as they are not exposed
 -|Cost | (--) |  as sams as datum
 2 | Safety | Datum |It is safe.
--|Ease of Use | Datum |It is easy to use.
+-|User friendly | Datum |It is easy to use.
 -|Portability | Datum |It is portable.
 -|Durability| Datum |It is durable.
 -|Cost | Datum |It is cost efficient.
 3 | Safety | (--)|Safe due to curved edges.
--|Ease of Use | (++) |Quite difficult Due to Voice input.
+-|User friendly| (++) |Quite difficult Due to Voice input.
 -|Portability | (+) |Hard to move as it is heavy.
 -|Durability| - |Very durable.
 -|Cost | -- |Little bit high.
 4 | Safety | (+) |Less safe due to sharp edges.
--|Ease of Use | - |Little difficult due to pressence of wired control.
+-|User friendly | - |Little difficult due to pressence of wired control.
 -|Portability | (+) |It is Portable.
 -|Durability| (+) |Less durable due to use of shafts.
 -|Cost | (--) |Cheaper.
