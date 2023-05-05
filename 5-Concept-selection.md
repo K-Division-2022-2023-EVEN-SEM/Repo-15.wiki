@@ -34,6 +34,9 @@ Design No. | Objective | Score Allocated | Justification for the Score
 -|Durability| (+) |Less durable due to use of shafts.
 -|Cost | (--) |Cheaper.
 
+## selected Design
+![Screenshot (4)](https://user-images.githubusercontent.com/131143086/236381662-b1aadcd7-4e73-46e6-8b04-9c4fd3fd5062.png)
+
 
 
 ## subsystems
@@ -53,27 +56,25 @@ Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 Spatial | - | - | -
 Data | - | - | -
 Material | Yes | Yes | -
-  |   |   |  
-  |   |   |  
-Subsystem 2 | Subsystem 1 | Subsystem 2 | Subsystem 3
+
+ 
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
 Spatial | - | - | -
 Data | - | - | -
 Material | Yes | Yes | -
-  |   |   |  
-Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
 Spatial | - | - | -
 Data | - | - | -
 Material | - | Yes | Yes
-  |   |   |  
-Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
 Spatial | - | - | -
 Data | - | - | -
 Material | - | - | Yes
 
 
 
-## selected Design
-![Screenshot (4)](https://user-images.githubusercontent.com/131143086/236381662-b1aadcd7-4e73-46e6-8b04-9c4fd3fd5062.png)
-
-## D. Product architecture
-![fun tree 1](https://user-images.githubusercontent.com/131255514/236428940-c4059964-5cf1-4f6a-8b29-9cb3ee1a9944.png)
