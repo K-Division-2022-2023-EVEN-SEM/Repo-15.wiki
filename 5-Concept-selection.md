@@ -10,3 +10,28 @@ Cost | 8 | (--) | Datum | -- | (--)
 Score(+) |   | 46 |   | 22 | 39
 Score (-) |   | 16 |   | 39 | 23
 Total |   | 30 |   | -17 | 16
+
+## Justifications
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Safety | (++) | the motors are housed inside.
+Ease of Use | (+) | Since it has only 1 button to on/off.
+Portability | (++) |
+Use of Standard Parts | (+) |
+Cost | (--) |  
+2 | Safety | Datum |
+Ease of Use | Datum |
+Portability | Datum |
+Use of Standard Parts | Datum |
+Cost | Datum |
+3 | Safety | -- |
+Ease of Use | (++) |
+Portability | (+) |
+Use of Standard Parts | - |
+Cost | -- |
+4 | Safety | (+) |
+Ease of Use | - |
+Portability | (+) |
+Use of Standard Parts | (+) |
+Cost | (--) |
+
