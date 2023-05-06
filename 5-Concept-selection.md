@@ -1,4 +1,4 @@
-## pugh chart
+## 5.1 pugh chart
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
 Safety | 8 | (++) | Datum | -- | (+)
@@ -10,7 +10,7 @@ Score(+) |   | 46 |   | 22 | 39
 Score (-) |   | 16 |   | 39 | 23
 Total |   | 30 |   | -17 | 16
 
-## Justifications
+## 5.2 Justifications
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
 1 | Safety | (++) | the motors are housed inside.
@@ -34,12 +34,12 @@ Design No. | Objective | Score Allocated | Justification for the Score
 -|Durability| (+) |Less durable due to use of shafts.
 -|Cost | (--) |Cheaper.
 
-## selected Design
+## 5.3 selected Design
 ![Screenshot (4)](https://user-images.githubusercontent.com/131143086/236381662-b1aadcd7-4e73-46e6-8b04-9c4fd3fd5062.png)
 
 
 
-## subsystems
+## 5.4 subsystems
 
 
 SL. No. | Subsystem
