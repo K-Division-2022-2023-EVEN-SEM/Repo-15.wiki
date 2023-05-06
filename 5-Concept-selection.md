@@ -44,10 +44,10 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 SL. No. | Subsystem
 ---------|---------|
-1 | Arm
-2 | Neck
-3 | Hip
-4 | Knee
+1 | Arm unit
+2 | Neck unit
+3 | Hip unit
+4 | Knee unit
 
  Interaction Details
 
