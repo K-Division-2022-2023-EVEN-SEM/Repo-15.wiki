@@ -53,28 +53,28 @@ SL. No. | Subsystem
 
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
-Spatial | - | - | -
+Spatial | Yes | Yes | -
 Data | - | - | -
-Material | Yes | Yes | -
+Material | - | - | -
 
  
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
-Spatial | - | - | -
+Spatial | Yes | Yes | -
 Data | - | - | -
-Material | Yes | Yes | -
+Material | - | - | -
 
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
-Spatial | - | - | -
+Spatial | - | Yes | Yes
 Data | - | - | -
-Material | - | Yes | Yes
+Material | - | - | -
 
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
-Spatial | - | - | -
+Spatial | - | - | Yes
 Data | - | - | -
-Material | - | - | Yes
+Material | - | - | -
 
 
 
