@@ -58,19 +58,19 @@ Data | - | - | -
 Material | - | - | -
 
  
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
 Spatial | Yes | Yes | -
 Data | - | - | -
 Material | - | - | -
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
 Spatial | - | Yes | Yes
 Data | - | - | -
 Material | - | - | -
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 4 | Subsystem 1 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
 Spatial | - | - | Yes
 Data | - | - | -
